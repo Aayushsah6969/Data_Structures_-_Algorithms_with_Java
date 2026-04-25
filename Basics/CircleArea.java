@@ -5,6 +5,7 @@ public class CircleArea {
       System.out.print("Enter the radius: ");
       float rad = sc.nextFloat();
       float area = 3.14f * rad * rad;
+        sc.close();
       System.out.println("Area of your circle is: "+ area);
       }
 }

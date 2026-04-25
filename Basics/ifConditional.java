@@ -11,5 +11,7 @@ System.out.println("You can vote for lower house");
         }else{
             System.out.println("You cant vote");
         }
+        sc.close();
+
     }
 }
