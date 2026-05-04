@@ -1,6 +1,6 @@
 public class KadanesAlgo {
     public static void main(String[] args) {
-        int arr[]={-2,-3,4,-1,-2,1,5,-3};
+        int arr[]={-1};
         int size=arr.length-1;
         int currSum=0, maxSum=0;
         for(int i=0; i<=size; i++){
