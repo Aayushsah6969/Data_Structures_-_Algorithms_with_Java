@@ -1,4 +1,3 @@
-
 public class usingArray {
     int[] arr;
     int top;
