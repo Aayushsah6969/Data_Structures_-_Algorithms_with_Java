@@ -49,11 +49,21 @@ public class LevelOrderTraversal {
             }
         }
     }
+    public static int sumNodes(Node root){
+        if(root == null){
+            return 0;
+        }
+        int lSum = sumNodes(root.left);
+        int rSum = sumNodes(root.right);
+        return lSum + rSum + root.data;
+    }
     public static void main(String[] args) {
         int nodes[] = {1,2,4,-1,-1,5,-1,-1,3,-1,6,-1,-1};
         BinaryTree tree = new BinaryTree();
         Node root = tree.buildTree(nodes);
         System.out.println(root.data);
         levelOrder(root);
+        System.out.println(sumNodes(root));
+
     }
 }
