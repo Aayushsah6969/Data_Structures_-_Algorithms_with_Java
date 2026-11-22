@@ -4,8 +4,10 @@ public static void main(String[] args){
     int temp = n;
     int sum = 0;
     while(temp > 0){
-        temp = temp/10;
+        // temp = temp/10;
         sum += Math.pow(temp%10,3);
+        temp = temp/10;
+
     }
     if(sum == n){
         System.out.println(n + " is an Armstrong number.");
