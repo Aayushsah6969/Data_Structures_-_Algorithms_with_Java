@@ -8,16 +8,19 @@ public class Constructor1 {
     }
 }
 
-class Student{
+class Student {
     String name;
     int roll;
-Student(){
-System.out.println("This is call");
-}
-Student(String name){
-    System.out.println("Name = "+name);
-}
-    Student(int val){
-        System.out.println("This value = "+val);
+
+    Student() {
+        System.out.println("This is call");
+    }
+
+    Student(String name) {
+        System.out.println("Name = " + name);
+    }
+
+    Student(int val) {
+        System.out.println("This value = " + val);
     }
 }
